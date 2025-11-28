@@ -1,0 +1,1 @@
+// welcome messages maybe later when funds available for a server
